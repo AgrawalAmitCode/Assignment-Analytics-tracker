@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  backend:
+    build: ./backend
+    container_name: analytics-backend
+    ports:
+      - "8080:8080"
+    depends_on:
+      - redis
+
+  frontend:
+    build: ./frontend
+    container_name: analytics-frontend
+    ports:
+      - "5173:5173"
