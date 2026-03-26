@@ -33,7 +33,7 @@ Client → /events API → Event Controller
 
 ---
 
-## 📡 API Documentation
+## API Documentation
 
 ### 1️⃣ Ingest Event
 
@@ -82,7 +82,7 @@ http://localhost:8080/analytics?userId=user1&top=5
 
 ---
 
-## ⚙️ How to Run the Project
+## How to Run the Project
 
 ### 🔹 Prerequisites
 
@@ -125,7 +125,7 @@ docker restart analytics-backend
 
 ---
 
-## 🌐 Application URLs
+## Application URLs
 
 | Service       | URL                             |
 | ------------- | ------------------------------- |
@@ -135,7 +135,7 @@ docker restart analytics-backend
 
 ---
 
-## 🧪 Testing the System
+## Testing the System
 
 ### Send Sample Event
 
@@ -150,7 +150,7 @@ curl -X POST http://localhost:8080/events \
   "session_id": "sess1"
 }'
 ```
-## 🚀 Future Improvements
+## Future Improvements
 
 * Kafka-based event streaming
 * WebSocket-based real-time UI updates
