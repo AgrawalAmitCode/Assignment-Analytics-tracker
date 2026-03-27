@@ -8,7 +8,7 @@ services:
       - "6379:6379"
 
   backend:
-    build: ./backend
+    build: ./backend/analyticsTracker
     container_name: analytics-backend
     ports:
       - "8080:8080"
@@ -16,7 +16,7 @@ services:
       - redis
 
   frontend:
-    build: ./frontend
+    build: ./frontend/analytics-dashboard
     container_name: analytics-frontend
     ports:
       - "5173:5173"
